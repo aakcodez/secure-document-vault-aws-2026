@@ -4,7 +4,6 @@ const s3 = new S3Client({
 region: "ap-south-2",
 credentials: {
 
-    
 }
 });
 
