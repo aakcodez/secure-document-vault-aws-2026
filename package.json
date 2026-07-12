@@ -1,13 +1,21 @@
 {
   "name": "secure-document-vault",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Secure Document Vault using AWS S3",
+  "main": "app.js",
   "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "aws",
+    "s3",
+    "express",
+    "nodejs",
+    "secure-document-vault"
+  ],
+  "author": "Team",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {

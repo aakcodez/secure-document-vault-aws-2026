@@ -1,0 +1,72 @@
+body{
+    background:#f4f7fc;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.navbar{
+    background:linear-gradient(135deg,#0d6efd,#4f46e5);
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+.brand-title{
+    font-weight:700;
+    font-size:1.3rem;
+}
+
+.dashboard-title{
+    font-weight:700;
+    color:#2c3e50;
+}
+
+.stat-card{
+    border:none;
+    border-radius:18px;
+    transition:0.3s;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.stat-card:hover{
+    transform:translateY(-5px);
+}
+
+.stat-icon{
+    font-size:2rem;
+}
+
+.upload-card,
+.table-card{
+    border:none;
+    border-radius:18px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.upload-zone{
+    border:2px dashed #0d6efd;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    background:#f8fbff;
+}
+
+.upload-zone i{
+    font-size:3rem;
+    color:#0d6efd;
+}
+
+.table{
+    vertical-align:middle;
+}
+
+.filename{
+    font-weight:600;
+}
+
+.badge-file{
+    font-size:0.75rem;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:#6c757d;
+}
